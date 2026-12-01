@@ -3,8 +3,7 @@
 // chunk costs one quad.
 //
 // Phaser 4: a RenderTexture's stamps are buffered until .render() (node_modules/phaser/src/textures/DynamicTexture.js
-// render(); see .claude/references/cached-sources.md), and a lost WebGL context loses its contents, so the owner bakes
-// again on 'restorewebgl'.
+// render()), and a lost WebGL context loses its contents, so the owner bakes again on 'restorewebgl'.
 import Phaser from 'phaser';
 import { CITY_ATLAS, seasonal } from './assets';
 import { overlaps, type Box } from './chunks';

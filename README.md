@@ -434,20 +434,6 @@ The backend contract is [docs/backend-contract.md](docs/backend-contract.md); it
 | "The city's AI is resting" | The kill switch is off or the budget was hit (see the [runbook](docs/runbook.md)). |
 | Player can't link their account | Create the stack from the in-game link *in the same Region*, then paste the 12-digit account id. More in [docs/connect-aws-account.md](docs/connect-aws-account.md#troubleshooting). |
 
-## For contributors using Claude Code
-
-This repo uses the official AWS plugins from the [Agent Toolkit for AWS](https://github.com/aws/agent-toolkit-for-aws),
-enabled in `.claude/settings.json`. Install them once:
-
-```
-/plugin install aws-core@claude-plugins-official      # AWS skills (CDK, IAM, containers, networking, security, cost, Well-Architected…)
-/plugin install aws-agents@claude-plugins-official    # AWS Knowledge MCP (official docs)
-/reload-plugins
-```
-
-Note that aws-core's AWS MCP server can call AWS APIs **with your credentials**. It's for your own
-development session only, and the game's agents never use it (see `CLAUDE.md`).
-
 ## The team
 
 Built at the **North Hackathon at Northumbria University**, where AWS City won **1st place**. 🏆

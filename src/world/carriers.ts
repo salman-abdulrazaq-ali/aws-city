@@ -1,5 +1,5 @@
 // Data carriers: the city's vehicles that stand for real data (src/game/RegionOverlay.ts drives them via Ambient.dispatchData). Pure, so the
-// tests and the card share one model. Everything else on the roads is ambience (CLAUDE.md "City life is ambience").
+// tests and the card share one model. Everything else on the roads is ambience.
 import type { DataLink } from '@/backend/contract';
 import carriersJson from '../../shared/carriers.json' with { type: 'json' };
 import type { Surface } from './traffic';

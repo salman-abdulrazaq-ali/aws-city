@@ -1,6 +1,6 @@
 // Learning traffic (plan round 3, Step 3): couriers that drive the real flows of shared/flows.json between buildings the
 // player has put up (CloudFront → S3, API Gateway → Lambda…), each a "how data flows" lesson you can tap. They're the
-// third thing on the roads that means something (CLAUDE.md "City life is ambience"): never the account's own data (the
+// third thing on the roads that means something (city life is ambience): never the account's own data (the
 // data carriers in carriers.ts are), drawn apart from those (a plain car with a dashed trail, never a roof beacon) and
 // inside the vehicle cap. Pure: which legs exist, what each one says, how many drive, and the city's rush hour.
 import { comboById, COMBOS } from './combos';

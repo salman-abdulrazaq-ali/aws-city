@@ -3,7 +3,7 @@
 // while the page is hidden, parks or stills everything under reduced motion (and follows that setting as it changes),
 // rebuilds on a Region change, keeps to the per-surface budget (plan B6) and is torn down with the scene.
 //
-// None of it stands for AWS activity: agents' work animations do that (CLAUDE.md "Agent animation = real AWS activity"),
+// None of it stands for AWS activity: agents' work animations do that (agent animation = real AWS activity),
 // and so do the data carriers dispatchData sends (real DataLinks and agent calls: src/world/carriers.ts).
 // The baseline packets are dim, small and trail-less, and stop while a task of the player's runs.
 import Phaser from 'phaser';
