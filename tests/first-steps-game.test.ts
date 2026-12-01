@@ -276,7 +276,7 @@ describe('the scenes are wired to the path (static: Phaser scenes don’t run un
     expect(scene).toMatch(/waiting\.push\(b\.setAlpha\(QUIZ_WAIT_ALPHA\), l\.setAlpha\(QUIZ_WAIT_ALPHA\)\)/);
   });
 
-  it('the rules draw nothing at random (determinism, CLAUDE.md)', () => {
+  it('the rules draw nothing at random (determinism)', () => {
     expect(read('src/game/firstStepsGame.ts')).not.toMatch(/Math\.random|\brng\(/);
   });
 });

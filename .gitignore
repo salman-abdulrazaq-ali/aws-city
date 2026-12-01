@@ -10,7 +10,8 @@ public/assets/kenney/_zips
 # local AWS backend state
 server/.data
 .omc
-.claude/worktrees/
+.claude/
+CLAUDE.md
 aws-city.config.json
 
 # Secrets and per-deploy files never go in git: env files (except the example), deploy outputs, and CDK's context

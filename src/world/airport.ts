@@ -1,7 +1,7 @@
 // The city airport: a runway and a control tower outside the gate in every Region, with a terminal and a cargo hangar
 // that go up as the player learns (how many buildings in this city have reached Practitioner). A cargo jet lands when a
-// building levels up and taxis to the stand with its crates: it celebrates learning, never AWS activity (CLAUDE.md: city
-// life is ambience). The site comes from the terrain (src/world/terrain.ts `airport`, the same per Region every time);
+// building levels up and taxis to the stand with its crates: it celebrates learning, never AWS activity (city life
+// is ambience). The site comes from the terrain (src/world/terrain.ts `airport`, the same per Region every time);
 // this module lays it out and plots the jet's ground route. Pure, so it's tested without Phaser (tests/airport.test.ts).
 import type { Progress } from '@/backend/contract';
 import { landmarkOf } from '@/state/cities';

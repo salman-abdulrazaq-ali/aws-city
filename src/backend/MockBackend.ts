@@ -874,8 +874,8 @@ export class MockBackend implements AgentBackend {
       const known = new Set(this.opts.knownAgents?.() ?? [...SERVICES.map((s) => s.id), 'concierge', 'lookout']);
       const options = AMBIENT.filter(([a, b]) => known.has(a) && known.has(b));
       const pick = options[Math.floor(Math.random() * options.length)];
-      // Chatter is talk, never work: no agent.state, so nobody walks to work or sits at a desk for it (CLAUDE.md:
-      // only real AWS calls animate work). And it waits while the player's own task runs, so it can't pass for it.
+      // Chatter is talk, never work: no agent.state, so nobody walks to work or sits at a desk for it (only
+      // real AWS calls animate work). And it waits while the player's own task runs, so it can't pass for it.
       if (pick && !this.running) {
         const [from, to, text] = pick;
         this.emit({ type: 'agent.message', from, to, text });

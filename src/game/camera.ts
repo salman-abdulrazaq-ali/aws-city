@@ -1,6 +1,6 @@
 // Camera framing for the city (pure, no Phaser): the starting zoom follows the map's size (a bigger map, bigger pixels),
 // on the whole core when it fits at that zoom, else on the Town Square (the 400 px side panel: zoom 1). Zoom stays on
-// integers so pixel art stays crisp (CLAUDE.md).
+// integers so pixel art stays crisp.
 import { GRID } from '@/world/layout';
 import { legacyPlan, type CityPlan } from '@/world/plan';
 import { CITY_ISO, cornerScreen, toScreen } from './iso';

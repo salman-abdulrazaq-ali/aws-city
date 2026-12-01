@@ -1,5 +1,5 @@
-// The one read of the extension's own files from UI code (CLAUDE.md "One seam to the backend": only src/backend/ does
-// network I/O). The sandbox's SVG export inlines its icons, so it reads them here. Only the extension's own bundled
+// The one read of the extension's own files from UI code (one seam to the backend: only src/backend/ does network
+// I/O). The sandbox's SVG export inlines its icons, so it reads them here. Only the extension's own bundled
 // assets: a relative or root-relative path under /assets/ on the page's own origin; anything else is refused unread.
 
 /** Schemes an extension page (or the dev server) is served from. */

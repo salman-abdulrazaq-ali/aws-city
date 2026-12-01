@@ -193,8 +193,8 @@ export const ISLAND_ROAD = 2;
 
 /**
  * A Region's real Availability Zones as islands (us-east-1 has six, us-west-2 four, most three), each labelled with its
- * AZ ID and, when the account told us, its name for it. The count and order come from zonesFor (CLAUDE.md: each Region
- * is built from real facts).
+ * AZ ID and, when the account told us, its name for it. The count and order come from zonesFor (each Region is built
+ * from real facts).
  */
 export const azsFor = (
   region: string,
