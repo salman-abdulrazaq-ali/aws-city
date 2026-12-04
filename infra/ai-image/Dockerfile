@@ -1,7 +1,7 @@
 # The city's AI on AWS without Bedrock: an open model served by Ollama on Fargate (Graviton, CPU only).
 # Built in AWS CodeBuild during the deploy (lib/service-stack.ts, @cdklabs/deploy-time-build), natively on ARM64.
 # Ollama 0.40.14 (released 2026-11-03), the arm64 image pinned by digest.
-FROM ollama/ollama:0.40.14@sha256:a2be4eed855ab2df84585f25e608fa68088988d2470c14dc736166b4770946c5
+FROM ollama/ollama:0.40.18@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec
 
 # The base image's Ubuntu packages get their security updates at build time (Inspector, 21 Nov 2026: glibc, pcre2, perl,
 # apt and ca-certificates had fixes the 0.40.14 image predates). apt checks every package against Ubuntu's keys. The
